@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+**/build/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Local config / secrets
+local.properties
+*.keystore
+*.jks
+*.keystore.properties
+
+# IDE files (recommended to ignore)
+.idea/
+*.iml
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.log
+
+# App bundles & APKs
+*.aab
+*.apk
+
+# Keep Gradle wrapper (DO commit these)
+!gradle/wrapper/gradle-wrapper.jar
